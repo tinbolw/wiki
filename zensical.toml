@@ -1,6 +1,6 @@
 [project]
-site_url = "https://www.example.com/"
-site_name = "Documentation"
+site_url = "https://wiki.tinbolw.com/"
+site_name = "tinbolw's wiki"
 # site_description = "Your project description"
 # site_author = "Your name"
 
@@ -10,16 +10,16 @@ site_name = "Documentation"
 # repo_name = "user/repo"
 # edit_uri = "edit/main/docs/"
 
-nav = [
-  { "Get started" = "index.md" },
-  { "Markdown in 5min" = "markdown.md" },
-]
+# nav = [
+#   { "Get started" = "index.md" },
+#   { "Markdown in 5min" = "markdown.md" },
+# ]
 
 # extra_css = ["stylesheets/extra.css"]
 # extra_javascript = ["javascripts/extra.js"]
 
 [project.theme]
-# variant = "classic"
+variant = "classic"
 # custom_dir = "overrides"
 # favicon = "images/favicon.png"
 language = "en"
@@ -116,3 +116,7 @@ pymdownx.tabbed.alternate_style = true
 pymdownx.tabbed.combine_header_slug = true
 pymdownx.tasklist.custom_checkbox = true
 pymdownx.tilde = {}
+
+[project.plugins.git-revision-date-localized]
+type = "date"
+enable_creation_date = true

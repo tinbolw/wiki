@@ -1,0 +1,1 @@
+Software listed under a specific platform just means I have used it before on that platform; it is not an exhaustive list of supported platforms.

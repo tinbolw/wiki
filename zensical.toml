@@ -120,3 +120,6 @@ pymdownx.tilde = {}
 [project.plugins.git-revision-date-localized]
 type = "date"
 enable_creation_date = true
+
+[project.markdown_extensions.pymdownx.quotes]
+callouts = true

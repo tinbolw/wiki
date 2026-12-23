@@ -1,4 +1,5 @@
 ---
+title: Ling Ling Website
 tags:
   - Frameworks/Next-js
   - Libraries/React
@@ -6,8 +7,8 @@ tags:
   - Features/APIReqs
   - Projects/Developing
 ---
-A website for my Discord server.
-# Features
+A website for my Discord server named after the potsticker brand.
+## Features
 ---
 - devlogs
 - information records

@@ -1,4 +1,5 @@
 ---
+title: discord-videolink-embedder
 tags:
   - Frameworks/Next-js
   - Libraries/React

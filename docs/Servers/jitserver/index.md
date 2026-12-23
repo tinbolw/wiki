@@ -1,8 +1,8 @@
 ---
 title: jitserver
 ---
-A home server running Proxmox, accessed through WireGuard, and monitored by the [[Servers/Pixel 6/index|Pixel 6]]. Below is an attempt at a diagram.
+A home server running Proxmox, accessed through WireGuard, and monitored by the [Pixel 6](../Pixel 6/index.md). Below is an attempt at a diagram (out of date).
 
-![[Pasted image 20260808182453.png]]
+![jitserver service diagram](img/Pasted image 20260808182453.png)
 
 Originally ran on the university network, with Tailscale + subnet routing.

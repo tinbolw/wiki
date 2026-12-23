@@ -1,6 +1,6 @@
-- ### 03/14/24 - Accepted into UW w/OSFA Academic Scholarship
-- #### 04/28/25 - Awarded OMA&D Scholarship
-- ### 05/23/25 - Accepted into UW Informatics
-- ### 07/31/25 - Accepted into UW Allen School
-- 04/14/26 - Won small COM<sup>2</sup> GitHub workshop [event](https://github.com/tinbolw/gitgudgames)
-- ### 07/31/26 - Awarded Global Seal of Biliteracy ([[Japanese/index|Japanese]])
+- 03/14/24 - Accepted into UW w/OSFA Academic Scholarship
+- 04/28/25 - Awarded OMA&D Scholarship
+- 05/23/25 - Accepted into UW Informatics
+- 07/31/25 - Accepted into UW Allen School
+- 04/14/26 - Won small COM<sup>2</sup> GitHub workshop event ([GitHub repo](https://github.com/tinbolw/gitgudgames))
+- 07/31/26 - Awarded Global Seal of Biliteracy in [Japanese](../Japanese/index.md)

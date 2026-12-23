@@ -1,4 +1,5 @@
 ---
+title: shell
 tags:
   - Frameworks/Quickshell
   - Frameworks/Qt

@@ -1,4 +1,5 @@
 ---
+title: Chisa
 tags:
   - Libraries/discord-js
   - Languages/JavaScript
@@ -10,7 +11,7 @@ tags:
 > more information coming soon!
 
 My original Discord bot.
-# Features
+## Features
 ---
 - AniList API integration
 - miscellaneous server management features (emoji/sticker backup)

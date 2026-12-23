@@ -1,4 +1,5 @@
 ---
+title: statbot
 tags:
   - Libraries/discord-js
   - Languages/JavaScript
@@ -7,6 +8,6 @@ tags:
   - Projects/Forgotten
 ---
 A Discord bot that tracks Mudae activity and syncs it with Google Sheets.
-# Features
+## Features
 ---
 - tracks KReacts, $dk, claims, bk

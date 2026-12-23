@@ -1,4 +1,5 @@
 ---
+title: FakeNitro
 tags:
   - Languages/C-Sharp
   - Features/APIReqs
@@ -7,7 +8,7 @@ tags:
   - Projects/Forgotten
 ---
 A Discord nitro alternative.
-# Features
+## Features
 ---
 - Collapsible floating GUI overlaid over Discord window
 - Use emojis from any server

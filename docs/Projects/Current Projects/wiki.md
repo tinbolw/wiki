@@ -1,11 +1,11 @@
 ---
+title: wiki
 tags:
   - Projects/Developing
 ---
-This is it! Connected to [[tinbolw.com]].
+This is it!
 
-Coming soon:
-
+## Coming soon:
 - [ ] links to my projects
 - [ ] better links for software
 - [ ] images!
@@ -19,7 +19,7 @@ Coming soon:
 - [ ] something like Google Graveyard for my projects?
 - [ ] add comments/contact
 
-# Progress
+## Progress
 
 | Section     | % Documented / 100 |
 | ----------- | ------------------ |

@@ -3,9 +3,11 @@ title: wiki
 tags:
   - Projects/Developing
 ---
-This is it!
+
+This is it! Moved from Quartz to Zensical, and open-sourced on 12/22/26.
 
 ## Coming soon:
+
 - [ ] links to my projects
 - [ ] better links for software
 - [ ] images!
